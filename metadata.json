@@ -1,0 +1,9 @@
+{
+  "name": "OnboardAI",
+  "description": "Agentic AI video-call-based onboarding for fintech. Features real-time reasoning nodes, compliance verification, and explainable AI risk assessments.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
